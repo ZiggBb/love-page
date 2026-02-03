@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Special Video for Munchvi</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+    font-family: Arial, sans-serif;
+  }
+
+  #videoContainer {
+    width: 90%;
+    max-width: 800px;
+    position: relative;
+  }
+
+  video {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  #backButton {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #ff4d6d;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+
+  #backButton:hover {
+    background-color: #ff1a3c;
+  }
+</style>
+</head>
+<body>
+
+<div id="videoContainer">
+  <video id="cuteVideo" controls autoplay>
+    <source src="cute.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+<a href="index.html" id="backButton">💖 Back to Love Page</a>
+
+</body>
+</html>
